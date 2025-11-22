@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+networkx
+python-louvain
+numpy
+pandas
+scipy
+pydantic
