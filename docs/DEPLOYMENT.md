@@ -722,6 +722,6 @@ After deployment:
 
 ---
 
-**Deployment checklist complete! 🚀**
+**Deployment checklist complete!**
 
 For issues, see [Troubleshooting](INSTALLATION.md#troubleshooting) or contact support.

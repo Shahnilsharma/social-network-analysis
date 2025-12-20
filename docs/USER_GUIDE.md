@@ -433,6 +433,6 @@ Now that you understand the basics:
 
 ---
 
-**Happy analyzing! 📊**
+**Happy analyzing!**
 
-For questions or issues, see [Support](../README.md#-support)
+For questions or issues, see [Support](../README.md#support)

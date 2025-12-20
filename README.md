@@ -9,7 +9,7 @@ A modern, interactive web application for analyzing social networks using advanc
 
 ![Application Preview](docs/images/preview.png)
 
-## 🌟 Features
+## Features
 
 ### Core Functionality
 - **Interactive Graph Visualization** - Force-directed layout with zoom, pan, and node selection
@@ -35,19 +35,19 @@ A modern, interactive web application for analyzing social networks using advanc
 - **Production Ready** - Comprehensive testing and error handling
 - **Scalable Architecture** - Handles networks with thousands of nodes
 
-## 📋 Table of Contents
+## Table of Contents
 
-- [Quick Start](#-quick-start)
-- [Installation](#-installation)
-- [Usage Guide](#-usage-guide)
-- [API Documentation](#-api-documentation)
-- [Architecture](#-architecture)
-- [Development](#-development)
-- [Deployment](#-deployment)
-- [Contributing](#-contributing)
-- [License](#-license)
+- [Quick Start](#quick-start)
+- [Installation](#installation)
+- [Usage Guide](#usage-guide)
+- [API Documentation](#api-documentation)
+- [Architecture](#architecture)
+- [Development](#development)
+- [Deployment](#deployment)
+- [Contributing](#contributing)
+- [License](#license)
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Python 3.12 or higher
@@ -90,11 +90,11 @@ npm run dev
 
 **Access the application:** http://localhost:5173
 
-## 📦 Installation
+## Installation
 
 For detailed installation instructions for different operating systems, see [INSTALLATION.md](docs/INSTALLATION.md)
 
-## 📖 Usage Guide
+## Usage Guide
 
 For a comprehensive user guide with screenshots and examples, see [USER_GUIDE.md](docs/USER_GUIDE.md)
 
@@ -105,7 +105,7 @@ For a comprehensive user guide with screenshots and examples, see [USER_GUIDE.md
 3. **Explore** - Click nodes to view metrics, zoom and pan the graph
 4. **Export** - Download analysis results (coming soon)
 
-## 🔌 API Documentation
+## API Documentation
 
 ### Endpoints
 
@@ -173,7 +173,7 @@ Perform community detection and calculate metrics.
 
 For complete API documentation, see [API.md](docs/API.md)
 
-## 🏗️ Architecture
+## Architecture
 
 ### System Overview
 
@@ -209,7 +209,7 @@ For complete API documentation, see [API.md](docs/API.md)
 
 For detailed architecture documentation, see [ARCHITECTURE.md](docs/ARCHITECTURE.md)
 
-## 💻 Development
+## Development
 
 ### Project Structure
 
@@ -246,7 +246,7 @@ npm test
 
 For development guidelines, see [CONTRIBUTING.md](docs/CONTRIBUTING.md)
 
-## 🚢 Deployment
+## Deployment
 
 ### Production Build
 
@@ -266,28 +266,28 @@ npm run preview
 
 For detailed deployment instructions (Docker, AWS, Heroku), see [DEPLOYMENT.md](docs/DEPLOYMENT.md)
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please read [CONTRIBUTING.md](docs/CONTRIBUTING.md) for details on our code of conduct and the process for submitting pull requests.
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - NetworkX team for the excellent graph library
 - FastAPI for the modern Python framework
 - D3.js community for visualization tools
 - Stanford Network Analysis Project (SNAP) for datasets
 
-## 📞 Support
+## Support
 
 - **Documentation:** [docs/](docs/)
 - **Issues:** [GitHub Issues](https://github.com/yourusername/social-network-analysis/issues)
 - **Email:** support@example.com
 
-## 🗺️ Roadmap
+## Roadmap
 
 - [ ] Export analysis results (CSV, JSON, PDF)
 - [ ] Additional community detection algorithms
@@ -299,4 +299,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Built with ❤️ for network science enthusiasts**
+**Built for network science enthusiasts**
